@@ -45,7 +45,7 @@
         <h1 id="aboutTitle">Антон<br><span>Юрков.</span></h1>
         <p class="hero-role">Java Backend Engineer</p>
         <p class="hero-lead">Проектирую и развиваю Java backend: billing-системы, платёжные интеграции и банковский enterprise. Работаю с архитектурой, legacy и надёжностью — от разбора требований до production.</p>
-        <p class="hero-lead">Использую LLM-агентов Claude и Codex для аналитики, проектирования, разработки и code review. Создаю Skills и MCP-инструменты для инженерных задач.</p>
+        <p class="hero-lead">Автоматизировал выпуск пользовательских лицензий в Платформе ОФД. Время операции сократилось <strong>с трёх рабочих дней до менее минуты</strong>, а участие разработчика БД больше не требуется.</p>
         <div class="hero-actions"><a class="button button-primary" href="#experience">Посмотреть опыт</a><a class="button button-quiet" href="https://t.me/AntonYurkov" target="_blank" rel="noopener noreferrer">Написать в Telegram</a></div>
       </div>
       <aside class="about-profile" aria-label="Краткий профиль">
@@ -81,7 +81,7 @@
               <div class="experience-group achievements">
                 <h4>Достижения</h4>
                 <ul>
-                  <li>Перенёс бизнес-логику из Oracle PL/SQL в Java. Результат billing-проекта — время создания лицензий сократилось <strong>с трёх рабочих дней до менее минуты</strong>.</li>
+                  <li>Перенёс бизнес-логику из Oracle PL/SQL в Java и автоматизировал выпуск пользовательских лицензий, сократив время операции <strong>с трёх рабочих дней до менее минуты</strong>.</li>
                   <li>Перевёл <strong>10 микросервисов на Java 25 и Spring Boot 4</strong>, адаптировал их к виртуальным потокам.</li>
                   <li>Настроил сбор метрик Prometheus и разработал <strong>дашборды Grafana</strong>.</li>
                   <li>Внедрил OpenSpec и ревью спецификаций до реализации. Настроил их проверку в CI.</li>
@@ -89,12 +89,19 @@
               </div>
               </div>
               <details class="experience-cases">
-                <summary>Кейсы <span class="cases-count">3 интеграции</span></summary>
+                <summary>Кейсы</summary>
                 <div class="case-menu">
+                  <details class="integration-case">
+                    <summary>Автоматизация выпуска и активации лицензий</summary>
+                    <div class="integration-content">
+                      <p><strong>До:</strong> клиент покупал и оплачивал услугу на сайте. Поддержка передавала запрос специалистам по БД, которые вручную пополняли лицевой счёт. Затем сумма списывалась со счёта и лицензия активировалась.</p>
+                      <p><strong>После:</strong> автоматизировал процесс в новой биллинговой платформе. После оплаты система создаёт и активирует лицензию <strong>менее чем за минуту</strong>.</p>
+                    </div>
+                  </details>
                   <details class="integration-case">
                     <summary>Интеграция с «Моментальными платежами» — Сбер Бизнес</summary>
                     <div class="integration-content">
-                      <p>Самостоятельно спроектировал, разработал и вывел сервис интеграции в production.</p>
+                      <p>Изучил API СберБизнеса, подготовил план интеграции, реализовал сервис и встроил его в биллинговую платформу. В тестовом контуре Сбера провели оплату и проверили поступление средств.</p>
                       <p><strong>Результат:</strong> запуск за две недели. За период эксплуатации не зарегистрировано обращений в поддержку, связанных с работой сервиса.</p>
                     </div>
                   </details>
@@ -135,7 +142,7 @@
                 <ul>
                   <li>Оптимизировал SQL и бизнес-логику: операции стали выполняться <strong>на 15–20% быстрее</strong>, нагрузка на БД снизилась.</li>
                   <li>Внедрил кэширование на Ehcache и помог восстановить SLA системы.</li>
-                  <li>Увеличил покрытие legacy-проекта тестами <strong>до 80%</strong> и внедрил обязательное unit-тестирование на JUnit и Jest.</li>
+                  <li>Довёл покрытие legacy-проекта тестами до <strong>80% по метрике Coverage в SonarQube</strong> и внедрил обязательное unit-тестирование на JUnit и Jest.</li>
                   <li>Разработал <strong>REST API для внутренних AI-агентов</strong>. Внедрял LLM в команде для написания тестов и рефакторинга legacy.</li>
                 </ul>
               </div>
